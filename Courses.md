@@ -2,6 +2,9 @@
 
 Last Updated: 12th of January 2024
 
+> [!NOTE]
+> Courses.
+
 ## SUDS Course
 
 Join us at Flagship Partners on Friday 2nd of February, 2024, for an informative FORS Safe Urban Driver Safety (SUDS) course. Enhance your skills and knowledge on VRUs and Urban Driving, supporting you in meeting the FORS Silver accreditation standards.
