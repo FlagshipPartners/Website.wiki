@@ -14,12 +14,17 @@ SUD is essential training for all commercial drivers operating HGVs regularly in
 
 Course content includes:
 •	Work Related Road Risk (WRRR)
+
 •	Fleet Operator Recognition Scheme (FORS) Silver level
+
 •	Construction Logistics and Community Safety (CLOCS) Standard
 Theory content:
 •	The changing streetscape and the urban environment
+
 •	Vulnerable road users and sharing the road safely
+
 •	Defensive driving techniques and understand vehicle safety equipment and how to maintain its effectiveness
 Practical content:
+
 •	On-cycle Training
 
