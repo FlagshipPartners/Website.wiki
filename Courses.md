@@ -1,6 +1,6 @@
 # Courses
 
-Last Updated: 12th of January 2024
+
 
 > [!NOTE]
 > Courses.
@@ -37,4 +37,11 @@ Practical content:
 •	On-cycle Training
 
 </details>
+Last Updated: 12th of January 2024
+
+
+***
+
+
+Second
 
