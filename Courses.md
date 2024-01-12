@@ -13,6 +13,7 @@ The course runs from 08.00-16.00. 07.45 registration for 08.00 start.
 SUD is essential training for all commercial drivers operating HGVs regularly in the urban environment and where there are high volumes of vulnerable road users, such as cyclists and pedestrians. This in-class training course is Driver CPC accredited and fully aligned to meet the requirements of:
 
 Course content includes:
+
 •	Work Related Road Risk (WRRR)
 
 •	Fleet Operator Recognition Scheme (FORS) Silver level
