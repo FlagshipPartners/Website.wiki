@@ -1,4 +1,4 @@
-# Courses
+# Open Courses
 
 
 
