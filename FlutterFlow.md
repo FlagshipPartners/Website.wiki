@@ -6,4 +6,6 @@ Access Firebase - Cloud Firestore here - https://console.firebase.google.com/u/0
 
 Login using: tabeerflagship@gmail.com
 
+Cloud Firestore is the back-end database system for the Driver iQ App.
+
 Remember to set the dates under Rules
