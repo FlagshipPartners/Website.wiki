@@ -8,6 +8,8 @@ Login using: tabeerflagship@gmail.com
 
 Cloud Firestore is the back-end database system for the Driver iQ App.
 
+
+
 ## Expiration Dates
 
-Remember to set the dates under Rules
+Remember to set the dates under Firestore Database > Rules - I have set it to expire in 2030.
