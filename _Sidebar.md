@@ -1,8 +1,5 @@
 ## [Flagship Partners](https://www.flagshippartners.co.uk/)
 
-## Flagship Academy
+## [Flagship Academy](https://flagshiplearning.wixsite.com/flagship-academy/)
 
-## Chiltern
-
-## Dalrod
 
