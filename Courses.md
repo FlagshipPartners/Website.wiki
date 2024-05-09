@@ -47,3 +47,5 @@ Set the price to £82.29
 
 ***
 
+## ILM L3 AWARD in Leadership and Management
+We offer ILM L3 AWARD in Leadership and Management not ILM L3 certificate.
