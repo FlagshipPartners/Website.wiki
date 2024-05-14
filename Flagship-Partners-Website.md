@@ -12,4 +12,4 @@ Excerpts have to be 236 characters in length, including spaces and punctuation.
 
 ## Social Previews
 
-Social previews must be The size of this image needs to be 1200px X 630px.
+Social previews must be 1200px X 630px.
